@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoProctor: Automated Online Test Proctoring</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Swiper CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Swiper JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Custom font application for Tailwind */
+        body { font-family: 'Roboto', sans-serif; }
+        /* Swiper Custom Styles */
+        .swiper-button-next, .swiper-button-prev { color: #007bff; }
+        .swiper-pagination-bullet-active { background: #007bff; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md fixed w-full top-0 z-50">
+        <nav class="flex justify-between items-center px-5 py-4 max-w-7xl mx-auto">
+            <div class="nav-brand">
+                <h1 class="text-2xl font-bold text-blue-600">AutoProctor</h1> <!-- Add logo image here: <img src="logo.png" alt="AutoProctor Logo" class="h-8 w-auto"> -->
+            </div>
+            <ul class="nav-menu hidden md:flex list-none space-x-8">
+    <li><a href="#features" class="text-gray-700 hover:text-blue-600 transition-colors">Features</a></li>
+    <li><a href="#how-to" class="text-gray-700 hover:text-blue-600 transition-colors">How It Works</a></li>
+    <li><a href="#integrations" class="text-gray-700 hover:text-blue-600 transition-colors">Integrations</a></li>
+    <li><a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a></li>
+    <li class="nav-link"><a href="#login" class="bg-blue-600 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-md transition-colors cursor-pointer" id="login-link">Login</a></li>
+</ul>
+            <div class="hamburger md:hidden flex flex-col cursor-pointer space-y-1.5">
+                <span class="w-6 h-0.5 bg-gray-700"></span>
+                <span class="w-6 h-0.5 bg-gray-700"></span>
+                <span class="w-6 h-0.5 bg-gray-700"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+<<section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-40 px-4 min-h-screen flex items-center justify-center relative" id="hero">
+  <!-- Overlay background could be kept or removed -->
+  <img src="image/M-1.png" alt="Proctoring Illustration" class="absolute inset-0 w-full h-full object-cover opacity-50">
+
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12 relative z-10">
+    <!-- Text content -->
+    <div class="text-center md:text-left md:w-1/2">
+      <h2 class="text-4xl md:text-6xl font-bold mb-6">AutoProctor: Automated Online Test Proctoring</h2>
+
+      <div class="flex flex-col md:flex-row justify-center md:justify-start items-center gap-8 mb-8 text-white">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-users text-2xl"></i>
+          <!-- Optional: Add user count or remove -->
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fas fa-chart-line text-2xl"></i>
+          <span class="text-lg">20M+ Tests</span>
+        </div>
+      </div>
+
+      <button class="bg-white text-blue-600 px-8 py-4 text-xl font-semibold rounded-lg hover:bg-gray-100 transition-colors" id="cta-signup-btn">Sign Up Free</button>
+    </div>
+
+    <!-- Image content -->
+    
+  </div>
+</section>
+
+
+    
+
+
+
+    <!-- Integrations Section -->
+    <section class="py-20 px-4 max-w-7xl mx-auto text-center" id="integrations">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-800">Using AutoProctor with your Assessment Platform</h2>
+        <p class="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">AutoProctor can be used in a variety of ways, depending on where you are conducting your tests</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <i class="fab fa-google text-5xl text-blue-500 mb-4 block mx-auto"></i> <!-- Replace with image: <img src="google-forms-icon.png" alt="Google Forms" class="w-16 h-16 mx-auto mb-4"> -->
+                <h3 class="text-xl font-semibold mb-2">Google Forms</h3>
+            </div>
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <i class="fab fa-microsoft text-5xl text-cyan-500 mb-4 block mx-auto"></i> <!-- Replace with image: <img src="microsoft-forms-icon.png" alt="Microsoft Forms" class="w-16 h-16 mx-auto mb-4"> -->
+                <h3 class="text-xl font-semibold mb-2">Microsoft Forms</h3>
+            </div>
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <i class="fas fa-globe text-5xl text-orange-500 mb-4 block mx-auto"></i> <!-- Replace with image: <img src="custom-site-icon.png" alt="Your Own Site" class="w-16 h-16 mx-auto mb-4"> -->
+                <h3 class="text-xl font-semibold mb-2">On Your Own Site</h3>
+            </div>
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <i class="fab fa-puzzle-piece text-5xl text-purple-500 mb-4 block mx-auto"></i> <!-- Replace with image: <img src="other-platforms-icon.png" alt="Other Platforms" class="w-16 h-16 mx-auto mb-4"> -->
+                <h3 class="text-xl font-semibold mb-2">With Other Test Platforms</h3>
+            </div>
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <i class="fas fa-graduation-cap text-5xl text-green-500 mb-4 block mx-auto"></i> <!-- Replace with image: <img src="socratease-icon.png" alt="Socratease Quizzes" class="w-16 h-16 mx-auto mb-4"> -->
+                <h3 class="text-xl font-semibold mb-2">AutoProctor Quiz</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section with Swiper Animation -->
+    <section class="py-20 px-4 max-w-7xl mx-auto text-center bg-gray-50" id="how-to">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 text-gray-800">How to use AutoProctor</h2>
+        <!-- Swiper Container -->
+        <div class="swiper how-to-swiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 mx-4 hover:shadow-lg hover:-translate-y-1 transition-transform max-w-md mx-auto">
+                        <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">1</div> <!-- Add icon image: <img src="create-test-icon.png" alt="Create Test Icon" class="w-12 h-12 mx-auto mb-4"> -->
+                        <h3 class="text-xl font-semibold mb-4">Create your test</h3>
+                        <p class="text-gray-600">Use your preferred quiz platform—Google Forms, Microsoft Forms, or any custom platform. If you don't have one, you can even create a test directly using AutoProctor's Socratease Quizzes.</p>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 mx-4 hover:shadow-lg hover:-translate-y-1 transition-transform max-w-md mx-auto">
+                        <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">2</div> <!-- Add icon image: <img src="settings-icon.png" alt="Settings Icon" class="w-12 h-12 mx-auto mb-4"> -->
+                        <h3 class="text-xl font-semibold mb-4">Set your proctoring settings</h3>
+                        <p class="text-gray-600">Enable tab-switching detection and full-screen enforcement to monitor the test environment. You can also add a timer, schedule the test, and set up candidate access rules.</p>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 mx-4 hover:shadow-lg hover:-translate-y-1 transition-transform max-w-md mx-auto">
+                        <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">3</div> <!-- Add icon image: <img src="share-link-icon.png" alt="Share Link Icon" class="w-12 h-12 mx-auto mb-4"> -->
+                        <h3 class="text-xl font-semibold mb-4">Share the test link</h3>
+                        <p class="text-gray-600">Once your settings are ready, AutoProctor generates a unique test link. Just share this link with your candidates. They don't need to install anything—just open the link and start the test.</p>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="swiper-slide">
+                    <div class="bg-white border border-gray-200 rounded-lg p-6 mx-4 hover:shadow-lg hover:-translate-y-1 transition-transform max-w-md mx-auto">
+                        <div class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">4</div> <!-- Add icon image: <img src="results-icon.png" alt="Results Icon" class="w-12 h-12 mx-auto mb-4"> -->
+                        <h3 class="text-xl font-semibold mb-4">View results and trust scores</h3>
+                        <p class="text-gray-600">After candidates finish the test, you can view their responses and see detailed proctoring reports. These include activity logs and a Trust Score to help you decide whether to trust the result.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Navigation Arrows (Visible on Desktop) -->
+            <div class="swiper-button-next hidden md:block"></div>
+            <div class="swiper-button-prev hidden md:block"></div>
+            <!-- Pagination Dots -->
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4 max-w-7xl mx-auto text-center" id="features">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 text-gray-800">Remote Proctoring Made Easy and Affordable</h2>
+        <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+    <!-- Icon Image -->
+    <img src="image/T-1.png" alt="Tab-Switching Icon" class="w-16 h-16 mx-auto mb-4" />
+    <h3 class="text-xl font-semibold mb-2">Tab-Switching Detection</h3>
+    <p class="text-2xl font-bold text-blue-600">Alerts on Switch</p>
+</div>
+
+                <!-- Add image: <img src="tab-switch-screenshot.jpg" alt="Tab-Switching Detection" class="w-full h-32 object-cover rounded mt-4"> -->
+            
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <img src="image/T-2.jpg" alt="Full-Screen Enforcement Icon" class="w-16 h-16 mx-auto mb-4" />
+                <h3 class="text-xl font-semibold mb-2">Full-Screen Enforcement</h3>
+                <p class="text-2xl font-bold text-blue-600">Forced Mode</p>
+                <!-- Add image: <img src="fullscreen-screenshot.jpg" alt="Full-Screen Enforcement" class="w-full h-32 object-cover rounded mt-4"> -->
+            </div>
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <h3 class="text-xl font-semibold mb-2">Activity Logging</h3>
+                <p class="text-2xl font-bold text-blue-600">Real-Time Logs</p>
+                <!-- Add image: <img src="activity-log-screenshot.jpg" alt="Activity Logging" class="w-full h-32 object-cover rounded mt-4"> -->
+            </div>
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <h3 class="text-xl font-semibold mb-2">Timer and Scheduling</h3>
+                <p class="text-2xl font-bold text-blue-600">Customizable</p>
+                <!-- Add image: <img src="timer-screenshot.jpg" alt="Timer and Scheduling" class="w-full h-32 object-cover rounded mt-4"> -->
+            </div>
+            <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+                <h3 class="text-xl font-semibold mb-2">Candidate Access Rules</h3>
+                <p class="text-2xl font-bold text-blue-600">Secure Entry</p>
+                <!-- Add image: <img src="access-rules-screenshot.jpg" alt="Candidate Access Rules" class="w-full h-32 object-cover rounded mt-4"> -->
+            </div>
+            <div class="bg-red-50 border border-red-200 rounded-lg p-6 shadow-md">
+                <h3 class="text-xl font-semibold mb-2 text-red-700">Trust Score</h3>
+                <p class="text-2xl font-bold text-red-600">Based on Logs</p>
+                <!-- Add image: <img src="trust-score-chart.png" alt="Trust Score Graph" class="w-full h-32 object-cover rounded mt-4"> -->
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- End-to-End Guide Section -->
+<section class="py-20 px-4 max-w-7xl mx-auto text-center bg-gray-50" id="end-to-end-guide">
+    <h2 class="text-3xl md:text-4xl font-bold mb-8 text-gray-800">End-to-End Guide: How to Create, Attempt, and View Proctoring Results</h2>
+    <p class="text-lg text-gray-600 mb-12 max-w-4xl mx-auto">This comprehensive guide walks you through the entire process of setting up, taking, and reviewing a proctored test using AutoProctor. From creation to results, we've got you covered with step-by-step instructions tailored to your project's focus on tab-switching detection and full-screen enforcement.</p>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <!-- Step 1: Create the Test -->
+        <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+            <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+            <h3 class="text-xl font-semibold mb-4">Create the Test</h3>
+            <ul class="text-left text-gray-600 space-y-2">
+                <li><strong>Choose a Platform:</strong> Use Google Forms, Microsoft Forms, or AutoProctor's built-in quiz creator.</li>
+                <li><strong>Add Questions:</strong> Include multiple-choice, short answer, or essay questions.</li>
+                <li><strong>Set Timer:</strong> Define the test duration (e.g., 60 minutes).</li>
+                <li><strong>Enable Proctoring:</strong> Turn on tab-switching detection and full-screen enforcement in settings.</li>
+                <li><strong>Save and Preview:</strong> Review the test and ensure proctoring is active.</li>
+            </ul>
+            <p class="text-sm text-gray-500 mt-4 italic">Tip: Test the proctoring features yourself before sharing.</p>
+        </div>
+        
+        <!-- Step 2: Attempt the Test -->
+        <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+            <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+            <h3 class="text-xl font-semibold mb-4">Attempt the Test</h3>
+            <ul class="text-left text-gray-600 space-y-2">
+                <li><strong>Access the Link:</strong> Open the shared test link in a supported browser (Chrome recommended).</li>
+                <li><strong>Grant Permissions:</strong> Allow camera and microphone access if required.</li>
+                <li><strong>Follow Rules:</strong> Stay in full-screen mode; avoid tab-switching to prevent alerts.</li>
+                <li><strong>Answer Questions:</strong> Complete the test within the time limit.</li>
+                <li><strong>Submit:</strong> Click submit when done; proctoring logs are recorded automatically.</li>
+            </ul>
+            <p class="text-sm text-gray-500 mt-4 italic">Tip: Ensure a quiet, distraction-free environment.</p>
+        </div>
+        
+        <!-- Step 3: View Proctoring Results -->
+        <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg hover:-translate-y-1 transition-transform">
+            <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+            <h3 class="text-xl font-semibold mb-4">View Proctoring Results</h3>
+            <ul class="text-left text-gray-600 space-y-2">
+                <li><strong>Log In to Dashboard:</strong> Access your AutoProctor account to view results.</li>
+                <li><strong>Review Responses:</strong> Check candidate answers and scores.</li>
+                <li><strong>Analyze Logs:</strong> Examine tab-switches, full-screen exits, and activity timestamps.</li>
+                <li><strong>Check Trust Score:</strong> Use the score to assess integrity (e.g., low score indicates potential cheating).</li>
+                <li><strong>Export Reports:</strong> Download detailed reports for records or further analysis.</li>
+            </ul>
+            <p class="text-sm text-gray-500 mt-4 italic">Tip: Use logs to provide feedback or investigate suspicious activity.</p>
+        </div>
+    </div>
+    
+    <div class="mt-12">
+        <p class="text-lg text-gray-600 mb-6">Ready to get started? Sign up today and create your first proctored test!</p>
+        
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white text-center py-8">
+        <p>&copy; 2025 AutoProctor. All rights reserved. | Contact: info@autoproctor.com</p>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50" id="modal-overlay">
+        <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4 relative">
+            <button id="close-modal" class="absolute top-2 right-2 text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            <h2 class="text-2xl font-bold mb-4 text-center">Login to AutoProctor</h2>
+            <form id="login-form">
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 mb-2">Email</label>
+                    <input type="email" id="email" class="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                </div>
+                <div class="mb-4">
+                    <label for="password" class="block text-gray-700 mb-2">Password</label>
+                    <input type="password" id="password" class="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition-colors">Login</button>
+            </form>
+        </div>
+    </div>
+    <!-- Sign Up Modal -->
+<div id="signup-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50" id="signup-modal-overlay">
+    <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4 relative">
+        <button id="close-signup-modal" class="absolute top-2 right-2 text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+        <h2 class="text-2xl font-bold mb-4 text-center">Sign Up for AutoProctor</h2>
+        <form id="signup-form">
+            <div class="mb-4">
+                <label for="signup-email" class="block text-gray-700 mb-2">Email</label>
+                <input type="email" id="signup-email" class="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+            </div>
+            <div class="mb-4">
+                <label for="signup-password" class="block text-gray-700 mb-2">Password</label>
+                <input type="password" id="signup-password" class="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" required minlength="6">
+            </div>
+            <div class="mb-4">
+                <label for="confirm-password" class="block text-gray-700 mb-2">Confirm Password</label>
+                <input type="password" id="confirm-password" class="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+            </div>
+            <button class="bg-blue-600 text-white px-8 py-4 text-xl font-semibold rounded-lg hover:bg-blue-700 transition-colors" id="cta-signup-btn">Sign Up </button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
